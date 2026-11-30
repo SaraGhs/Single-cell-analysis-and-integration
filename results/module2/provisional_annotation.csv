@@ -1,0 +1,8 @@
+cluster,provisional_label,review_note,cells,status
+0,T-cell-enriched; subtype unresolved,T-marker evidence; inspect expanded panel,1172,Provisional; no independent ground truth
+1,B-cell-enriched,B-marker evidence; provisional,342,Provisional; no independent ground truth
+2,FCGR3A-monocyte-like,Review FCGR3A/MS4A7 with myeloid markers,191,Provisional; no independent ground truth
+3,Cytotoxic lymphocytes; NK/T unresolved,Review T-marker and cytotoxic-marker combinations,436,Provisional; no independent ground truth
+4,CD14-monocyte-like,Review CD14/S100A8/S100A9; provisional,449,Provisional; no independent ground truth
+5,Dendritic-like; subtype unresolved,Small group; mixed or subtype-specific markers need review,36,Provisional; no independent ground truth
+6,Platelet-associated; unresolved,Very small group; ambient RNA/doublets not excluded,12,Provisional; no independent ground truth

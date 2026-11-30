@@ -1,0 +1,17 @@
+{
+  "input_sha256": "10b686faa3c5329a59f50b2114731b150de9ff8c96f3ff1ba0d01031cfaa4309",
+  "cells": 2638,
+  "genes": 13656,
+  "counts_integer_nonnegative": true,
+  "log_normalization_matches_counts": true,
+  "raw_matches_log_normalized_X": true,
+  "cluster_sizes": {
+    "0": 1172,
+    "1": 342,
+    "2": 191,
+    "3": 436,
+    "4": 449,
+    "5": 36,
+    "6": 12
+  }
+}

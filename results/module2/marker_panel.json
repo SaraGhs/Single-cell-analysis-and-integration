@@ -1,0 +1,46 @@
+{
+  "requested": {
+    "T-associated": [
+      "CD3D",
+      "CD3E",
+      "TRAC",
+      "IL7R",
+      "CCR7",
+      "CD8A",
+      "CD8B"
+    ],
+    "B-associated": [
+      "MS4A1",
+      "CD79A",
+      "CD37"
+    ],
+    "Cytotoxic-associated": [
+      "NKG7",
+      "GNLY",
+      "PRF1",
+      "GZMB"
+    ],
+    "Myeloid-associated": [
+      "LYZ",
+      "LST1",
+      "S100A8",
+      "S100A9",
+      "CD14",
+      "FCGR3A",
+      "MS4A7"
+    ],
+    "DC-associated": [
+      "FCER1A",
+      "CD1C",
+      "CLEC10A",
+      "CLEC4C"
+    ],
+    "Platelet-associated": [
+      "PPBP",
+      "PF4"
+    ]
+  },
+  "missing": [
+    "TRAC"
+  ]
+}

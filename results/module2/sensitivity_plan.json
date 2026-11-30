@@ -1,0 +1,89 @@
+{
+  "settings": [
+    {
+      "pcs": 30,
+      "neighbors": 10,
+      "resolution": 0.5,
+      "seed": 42
+    },
+    {
+      "pcs": 20,
+      "neighbors": 10,
+      "resolution": 0.3,
+      "seed": 42
+    },
+    {
+      "pcs": 20,
+      "neighbors": 10,
+      "resolution": 0.5,
+      "seed": 42
+    },
+    {
+      "pcs": 20,
+      "neighbors": 10,
+      "resolution": 0.8,
+      "seed": 42
+    },
+    {
+      "pcs": 30,
+      "neighbors": 10,
+      "resolution": 0.3,
+      "seed": 42
+    },
+    {
+      "pcs": 30,
+      "neighbors": 10,
+      "resolution": 0.8,
+      "seed": 42
+    },
+    {
+      "pcs": 40,
+      "neighbors": 10,
+      "resolution": 0.3,
+      "seed": 42
+    },
+    {
+      "pcs": 40,
+      "neighbors": 10,
+      "resolution": 0.5,
+      "seed": 42
+    },
+    {
+      "pcs": 40,
+      "neighbors": 10,
+      "resolution": 0.8,
+      "seed": 42
+    },
+    {
+      "pcs": 30,
+      "neighbors": 5,
+      "resolution": 0.5,
+      "seed": 42
+    },
+    {
+      "pcs": 30,
+      "neighbors": 15,
+      "resolution": 0.5,
+      "seed": 42
+    },
+    {
+      "pcs": 30,
+      "neighbors": 10,
+      "resolution": 0.5,
+      "seed": 123
+    },
+    {
+      "pcs": 30,
+      "neighbors": 10,
+      "resolution": 0.5,
+      "seed": 2026
+    }
+  ],
+  "fixed": "retained cells, genes, normalization, HVGs and saved PCA",
+  "not_tested": [
+    "QC thresholds",
+    "HVG selection",
+    "normalization",
+    "donor generalization"
+  ]
+}

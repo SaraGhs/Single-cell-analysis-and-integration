@@ -3,7 +3,8 @@ One repository, incremental milestones
 
 Suggested repository name: single-cell-analysis-and-integration
 Current status: baseline outputs reviewed and packaged for an initial GitHub snapshot.
-Annotation/robustness and multi-sample integration remain planned.
+Provisional annotation and fixed-PCA clustering sensitivity have been executed and reviewed.
+Broader preprocessing sensitivity and multi-sample integration remain open.
 
 Project question
 How do documented preprocessing choices, marker review and multi-sample
@@ -22,7 +23,9 @@ Commit and publish this milestone only after reviewing the actual outputs.
 Keep cell-type assignments unconfirmed at this baseline stage.
 
 Milestone 2 — Annotation and robustness — target release v0.2
-Status: planned; not implemented or executed as an extension yet.
+Status: provisional annotation and 13-setting fixed-PCA clustering sensitivity executed and reviewed.
+QC-threshold, normalization and HVG-selection sensitivity remain unimplemented.
+Do not describe the entire planned robustness scope as completed.
 Use the retained PBMC3k counts, marker evidence and metadata from milestone 1.
 Assess plausible cell identities from multiple markers and an appropriate
 reference. Keep uncertain or mixed groups labelled unresolved.

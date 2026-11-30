@@ -1,0 +1,10 @@
+{
+  "input_verified": true,
+  "primary_partition_reproduced": true,
+  "settings_completed": 13,
+  "all_cells_annotated": true,
+  "confirmed_cell_types": false,
+  "QC_threshold_sensitivity_tested": false,
+  "doublet_detection_performed": false,
+  "multi_sample_integration_performed": false
+}

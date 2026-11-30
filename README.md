@@ -1,10 +1,10 @@
 # Single-Cell Analysis and Integration
 
-One portfolio project developed through linked modules: an exploratory PBMC3k baseline, planned annotation and robustness work, and planned multi-sample integration. The current results belong to the baseline only.
+One portfolio project developed through linked modules: an exploratory PBMC3k baseline, planned annotation and robustness work, and planned multi-sample integration. Published results now include the PBMC3k baseline and a provisional annotation / fixed-PCA clustering sensitivity extension. Multi-sample integration remains planned.
 
 ## Module 1 status
 
-The exploratory baseline is ready for an initial portfolio snapshot. QC, cluster sizes, exported labels, resolution comparisons and marker tables have been reviewed. The supplied earlier executed notebook contains nine executed code cells and no stored error outputs. A compatible-environment recovery produced byte-identical exports for the ten files listed in the recovery review. Later modules remain planned. The recovered H5AD size and SHA256 match its manifest; its internal matrices have not been independently loaded during this packaging review.
+The exploratory baseline is ready for an initial portfolio snapshot. QC, cluster sizes, exported labels, resolution comparisons and marker tables have been reviewed. The supplied earlier executed notebook contains nine executed code cells and no stored error outputs. A compatible-environment recovery produced byte-identical exports for the ten files listed in the recovery review. The annotation and fixed-PCA clustering sensitivity extension is documented below; broader preprocessing robustness and integration remain open. The recovered H5AD size and SHA256 match its manifest; its internal matrices have not been independently loaded during this packaging review.
 
 ## Data and provenance
 
@@ -47,11 +47,11 @@ The seven clusters have different marker-expression patterns. Broad provisional 
 
 At resolutions 0.3 and 0.8, the workflow produced six and nine clusters. Agreement with the primary partition was ARI 0.9181 and 0.6409, respectively. ARI here compares clusterings, not labels against known truth. This limited comparison is a starting point for the next module, not a completed robustness study.
 
-## Limitations and next module
+## Baseline limitations and extensions
 
 One donor and one sample do not support donor-level disease inference or a multi-batch integration claim. No formal doublet detection, confirmed cell-type annotation or supervised accuracy was computed. Marker statistics reuse the clustering data and are interpreted descriptively. UMAP separation is not evidence of diagnostic accuracy.
 
-Next: review marker combinations and uncertain groups, then evaluate a limited, documented set of preprocessing and clustering choices. Any multi-sample scVI work will use separately documented suitable data and remain in this same repository.
+Module 2 adds marker review and fixed-PCA clustering sensitivity. QC-threshold, normalization and HVG-selection robustness remain untested. Any multi-sample scVI work will use separately documented suitable data and remain in this same repository.
 
 ## Reproducibility and contribution
 
@@ -90,3 +90,22 @@ The earlier executed notebook used pandas 3.1.1 and AnnData 0.13.4. The recovere
 The recovered processed H5AD is kept separately: 24,990,729 bytes, SHA256 `10b686faa3c5329a59f50b2114731b150de9ff8c96f3ff1ba0d01031cfaa4309`. It is not included in this lightweight repository snapshot; rerunning creates it under `singlecell_pbmc3k_project/artifacts/`. The source matrix is downloaded through the documented Scanpy loader. Keep a separate local backup of the recovered H5AD.
 
 The rerun notebook and standalone script passed syntax checks during packaging; the complete analysis was not rerun by the packaging reviewer. No newly executed recovery notebook or independent H5AD matrix verification is claimed.
+
+## Module 2: provisional annotation and clustering sensitivity
+
+The [executed extension notebook](notebooks/PBMC3k_Annotation_and_Robustness.ipynb) uses the verified recovered H5AD with the same 2,638 cells. Input checks passed for count validity, stored log-normalization and the original partition. The primary graph/clustering reconstruction reproduced the saved partition exactly (ARI 1.0). This reproduction is a consistency check, not independent biological validation.
+
+The expanded panel contained 27 requested genes; TRAC was absent from the retained gene set, leaving 26 available genes. [Marker evidence](results/module2/marker_evidence.csv) reports expression summaries for each cluster. Broad candidate labels remain provisional: T-cell-enriched, B-cell-enriched, FCGR3A-monocyte-like, CD14-monocyte-like, cytotoxic lymphocytes with NK/T unresolved, dendritic-like with subtype unresolved, and platelet-associated with composition unresolved. No confirmed cell-type accuracy is available.
+
+![Expanded marker evidence](results/module2/expanded_marker_dotplot.png)
+![Provisional annotation on the baseline UMAP](results/module2/provisional_umap.png)
+
+Thirteen prespecified clustering settings were evaluated, including the primary reconstruction. The remaining twelve produced 6-9 clusters and ARI 0.6395-0.9740 versus baseline. At resolution 0.5, changing PCs, neighbors or seed produced ARI 0.9093-0.9740. At resolution 0.8, agreement was lower (ARI 0.6395-0.7134). Cluster granularity therefore depends on the settings; high overall agreement does not establish stable identity for every small group.
+
+![Clustering agreement](results/module2/clustering_agreement.png)
+
+The analysis holds retained cells, normalization, HVGs and the fitted PCA fixed while varying the number of saved PCs used, neighbors, resolution and seed. It is not a QC-threshold, normalization or HVG-selection robustness study. [Per-cluster overlap](results/module2/cluster_overlap.csv) supplements global ARI and is descriptive, not accuracy. Candidate labels were specified before this extension and are not automatically revised from the sensitivity plots.
+
+The packaging review independently recomputed all 13 ARIs and 91 best-Jaccard scores from the per-cell assignments, checked barcode/label consistency against Module 1, and compared all seven code cells against the supplied starter. No stored error outputs were present. Expression summaries and matrix checks were produced by the user's notebook run; this review did not independently reload the H5AD or recompute expression. See [review details](review/MODULE2_VERIFICATION.txt).
+
+Next: retain unresolved biological labels, then select and document genuinely multi-sample data for the planned scVI module. Broader preprocessing sensitivity remains an explicit open item.

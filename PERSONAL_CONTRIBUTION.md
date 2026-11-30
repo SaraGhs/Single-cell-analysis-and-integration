@@ -17,3 +17,7 @@ The recorded resolution comparisons measure agreement between partitions; they a
 ## Scope of the larger project
 
 This is module 1 of one Single-Cell Analysis and Integration project. Annotation and robustness will be developed next; integration with scVI will require a suitable genuinely multi-sample dataset. Those later modules, formal doublet detection and donor-level disease comparisons have not been completed in this baseline.
+
+## Module 2 extension
+
+I executed the AI-assisted annotation and clustering-sensitivity notebook in Colab and supplied the executed notebook and generated results for review. It preserved the baseline cell set and examined 13 prespecified clustering settings. The candidate names are provisional interpretations rather than independently validated cell types. The code and settings were provided through guided AI assistance; unrecorded independent methods design is not claimed. QC-threshold sensitivity, doublet detection and multi-sample integration have not been completed.
