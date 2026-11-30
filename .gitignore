@@ -1,0 +1,7 @@
+data/
+artifacts/
+*.h5ad
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+singlecell_pbmc3k_project/
