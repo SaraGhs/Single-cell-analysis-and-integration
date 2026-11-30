@@ -1,0 +1,14 @@
+PBMC3k recovery artifact review
+
+Recovered H5AD: 24,990,729 bytes.
+SHA256: 10b686faa3c5329a59f50b2114731b150de9ff8c96f3ff1ba0d01031cfaa4309
+File size and hash match the recovered artifact manifest. ZIP integrity check passed.
+
+Byte-identical to the previous run: raw_cell_qc.csv, cell_filter_flags.csv, retained_cell_metadata.csv, gene_features.csv, cluster_sizes.csv, resolution_sensitivity.csv, top10_markers_per_cluster.csv, top100_markers_per_cluster.csv, qc_summary.json, config.json.
+
+Environment changes: pandas 3.1.1 -> 2.2.3; anndata 0.13.4 -> 0.12.6. The compared exported analysis results are unchanged. H5AD binary identity across the two environments is not claimed.
+
+2700 input cells; 2638 retained; 13656 retained genes; 7 primary clusters.
+The H5AD internal matrices were not independently loaded in this review. Notebook-reported checks are distinguished from independent file/hash and CSV comparisons.
+
+Next milestone in the SAME project: provisional marker-based annotation and robustness review. Confirmed cell-type labels, doublet detection and multi-sample integration remain incomplete.

@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "min_genes": 200,
+  "max_genes": 2500,
+  "max_mito_percent": 5.0,
+  "min_cells_per_gene": 3,
+  "normalization_target": 10000,
+  "n_highly_variable_genes": 2000,
+  "pca_components": 50,
+  "neighbor_pcs": 30,
+  "n_neighbors": 10,
+  "primary_leiden_resolution": 0.5,
+  "sensitivity_resolutions": [
+    0.3,
+    0.8
+  ]
+}

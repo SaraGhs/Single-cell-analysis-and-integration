@@ -1,0 +1,16 @@
+{
+  "raw_cells": 2700,
+  "raw_genes": 32738,
+  "retained_cells": 2638,
+  "retained_genes": 13656,
+  "removed_cells": 62,
+  "removed_genes": 19082,
+  "individual_flags": {
+    "too_few_genes": 0,
+    "too_many_genes": 5,
+    "high_mitochondrial_fraction": 57
+  },
+  "note": "Individual removal flags can overlap; do not sum them as separate excluded cells.",
+  "doublet_detection_performed": false,
+  "batch_integration_performed": false
+}

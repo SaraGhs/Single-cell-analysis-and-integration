@@ -1,0 +1,7 @@
+{
+  "file_name": "pbmc3k_processed.h5ad",
+  "bytes": 24990729,
+  "sha256": "10b686faa3c5329a59f50b2114731b150de9ff8c96f3ff1ba0d01031cfaa4309",
+  "included_in_lightweight_zip": false,
+  "reason": "Processed matrix stored separately; notebook regenerates it."
+}

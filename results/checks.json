@@ -1,0 +1,14 @@
+{
+  "counts_layer_preserved": true,
+  "raw_slot_contains_full_log_normalized_genes": true,
+  "finite_pca": true,
+  "finite_umap": true,
+  "cluster_cell_counts_sum_to_retained": true,
+  "final_cells": 2638,
+  "final_genes": 13656,
+  "primary_clusters": 7,
+  "supervised_accuracy_computed": false,
+  "confirmed_cell_type_annotation": false,
+  "batch_integration_performed": false,
+  "doublet_detection_performed": false
+}

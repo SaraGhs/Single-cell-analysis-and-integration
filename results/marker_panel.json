@@ -1,0 +1,30 @@
+{
+  "T-cell-associated": [
+    "CD3D",
+    "CD3E"
+  ],
+  "B-cell-associated": [
+    "MS4A1",
+    "CD79A"
+  ],
+  "Cytotoxic-associated": [
+    "NKG7",
+    "GNLY"
+  ],
+  "Myeloid-associated": [
+    "LYZ",
+    "LST1"
+  ],
+  "FCGR3A-associated": [
+    "FCGR3A",
+    "MS4A7"
+  ],
+  "Platelet-associated": [
+    "PPBP",
+    "PF4"
+  ],
+  "DC-associated": [
+    "FCER1A",
+    "CST3"
+  ]
+}

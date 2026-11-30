@@ -1,0 +1,14 @@
+{
+  "dataset": "10x PBMC3k unnormalized counts in Scanpy raw H5AD format",
+  "source_page": "https://www.10xgenomics.com/datasets/3-k-pbm-cs-from-a-healthy-donor-1-standard-1-1-0",
+  "download_url": "https://falexwolf.de/data/pbmc3k_raw.h5ad",
+  "loader": "scanpy.datasets.pbmc3k",
+  "distribution": "Raw-count H5AD mirror referenced in Scanpy 1.11.5 source; not the processed dataset.",
+  "license": "CC BY 4.0 as stated on the 10x dataset page",
+  "study": "One healthy human donor; a single PBMC sample",
+  "downloaded_file_sha256": "89a96f1beaa2dd83a687666d3f19a4513ac27a2a2d12581fcd77afed7ea653a1",
+  "raw_cells": 2700,
+  "raw_genes": 32738,
+  "starting_point": "Filtered UMI count matrix, not FASTQ processing",
+  "retrieved_at_utc": "2026-11-30T03:53:35.894049+00:00"
+}
