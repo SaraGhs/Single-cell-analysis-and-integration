@@ -1,0 +1,10 @@
+{
+  "seconds": 548.8181102275848,
+  "best_checkpoint": "/content/singlecell_module3b/artifacts/checkpoints/epoch=98-step=3564-elbo_validation=579.5720825195312",
+  "minimum_validation_negative_elbo": 579.5720825195312,
+  "best_weights_reloaded_by_callback": true,
+  "device": "CPU",
+  "epoch_cap": 100,
+  "validation_scope": "Cell-level optimization; not held-out donor generalization",
+  "reload_latent_comparison_passed": true
+}

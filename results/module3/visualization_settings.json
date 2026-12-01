@@ -1,0 +1,9 @@
+{
+  "transformer": "Exact sklearn KNeighborsTransformer with csr_matrix output",
+  "n_neighbors": 30,
+  "metric": "euclidean",
+  "random_state": 42,
+  "umap_min_dist": 0.3,
+  "scope": "Visualization only; trained weights, embeddings and Section 6 metrics unchanged",
+  "reason": "Scanpy 1.11.5 sparse-array compatibility repair"
+}

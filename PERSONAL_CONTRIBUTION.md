@@ -16,8 +16,14 @@ The recorded resolution comparisons measure agreement between partitions; they a
 
 ## Scope of the larger project
 
-This is module 1 of one Single-Cell Analysis and Integration project. Annotation and robustness will be developed next; integration with scVI will require a suitable genuinely multi-sample dataset. Those later modules, formal doublet detection and donor-level disease comparisons have not been completed in this baseline.
+This is module 1 of one Single-Cell Analysis and Integration project. Annotation and robustness will be developed next; the integration extension now uses a separately documented lung atlas. Formal doublet detection and donor-level disease comparisons are not included in the PBMC3k baseline.
 
 ## Module 2 extension
 
-I executed the AI-assisted annotation and clustering-sensitivity notebook in Colab and supplied the executed notebook and generated results for review. It preserved the baseline cell set and examined 13 prespecified clustering settings. The candidate names are provisional interpretations rather than independently validated cell types. The code and settings were provided through guided AI assistance; unrecorded independent methods design is not claimed. QC-threshold sensitivity, doublet detection and multi-sample integration have not been completed.
+I executed the AI-assisted annotation and clustering-sensitivity notebook in Colab and supplied the executed notebook and generated results for review. It preserved the baseline cell set and examined 13 prespecified clustering settings. The candidate names are provisional interpretations rather than independently validated cell types. The code and settings were provided through guided AI assistance; unrecorded independent methods design is not claimed. QC-threshold sensitivity and doublet detection remain unperformed. The separate integration extension is documented below.
+
+## Module 3: lung atlas comparison
+
+I ran the AI-assisted scVI dataset audit and PCA-versus-scVI comparison in Colab and supplied the executed notebooks, metadata, training histories, evaluation outputs and saved artifacts for review. The predefined pipeline sampled 10,000 cells from 16 batches/donors, reserved 1,000 cells for optimization validation, trained one unsupervised scVI model and compared the saved representations. The supplied fixes addressed an HTTP download rejection and a sparse-format issue during UMAP visualization. These were guided code changes, not independently designed methods.
+
+The results show improved conditional batch-composition agreement and slightly increased reference-label silhouette, alongside lower local reference-label agreement. I do not interpret the plots as proof of uniform improvement, technical-only correction or unseen-donor generalization. Batch and donor coincide, and fractional corrected pseudocounts are retained. The project does not include independent cell-type ground truth, clinical validation or a comprehensive method benchmark.

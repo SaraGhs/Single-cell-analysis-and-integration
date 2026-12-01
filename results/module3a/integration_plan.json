@@ -1,0 +1,19 @@
+{
+  "question": "How do an unintegrated PCA representation and unsupervised scVI compare for batch mixing while preserving reference-annotated structure?",
+  "dataset_separate_from_PBMC3k": true,
+  "prospective_cell_budget": 10000,
+  "sampling": "Seeded stratified sampling by real batch, without using reference cell labels; exact selection to be fixed after audit",
+  "features": "Use the upstream selected 2000 genes; identical cells and genes for both representations",
+  "baseline": "Library-size normalization, log1p, scaled PCA with a fixed dimensionality",
+  "model": "Unsupervised SCVI, counts layer, batch covariate; reference labels excluded from model inputs",
+  "training": "One prespecified run with recorded train/validation indices, fixed epoch cap and validation-based stopping/checkpointing; no label-based model tuning",
+  "evaluation": "Same-cell descriptive comparison: reference-label separation plus within-reference-type batch mixing where supported; report label/batch confounding and small strata. No ground-truth accuracy or generalization claim.",
+  "split_scope": "Cell-level validation is optimization monitoring, not donor-independent evaluation. Embedding metrics are descriptive/transductive.",
+  "unknown_until_review": [
+    "Actual count scale and upstream corrections",
+    "Batch/donor/label balance",
+    "Eligible shared-label strata",
+    "Final sampling allocation and numeric training settings"
+  ],
+  "status": "Plan only; no integration result"
+}

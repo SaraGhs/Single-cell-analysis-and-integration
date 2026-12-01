@@ -1,0 +1,18 @@
+reference_label,eligible_cells,eligible_batches,included
+B cell,385,1,False
+Basal 1,592,5,True
+Basal 2,980,6,True
+Ciliated,946,11,True
+Dendritic cell,385,7,True
+Endothelium,303,10,True
+Fibroblast,203,7,True
+Ionocytes,0,0,False
+Lymphatic,89,3,True
+Macrophage,2236,8,True
+Mast cell,282,7,True
+Neutrophil_CD14_high,498,3,True
+Neutrophils_IL1R2,142,1,False
+Secretory,751,9,True
+T/NK cell,513,8,True
+Type 1,137,4,True
+Type 2,1338,7,True

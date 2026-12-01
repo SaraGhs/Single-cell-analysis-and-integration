@@ -1,0 +1,10 @@
+{
+  "url": "https://exampledata.scverse.org/scvi-tools/lung_atlas_preprocessed.h5ad",
+  "sha256": "a5f3c171713f3b3f5791ea2ac59f55c5f79dd1cb7eb9d1ca748176a385d71e5c",
+  "source_shape": [
+    32472,
+    2000
+  ],
+  "counts": "Provided corrected pseudocounts preserved without rounding",
+  "confounding": "Batch IDs equal donor IDs in audited source"
+}

@@ -1,0 +1,26 @@
+{
+  "selected_indices.npz": {
+    "bytes": 160770,
+    "sha256": "e25e1a82acbae7de8cfe176b7be1c41810ae6b93fe66b2691d4855b1f971b961"
+  },
+  "pca_parameters.npz": {
+    "bytes": 262501,
+    "sha256": "29adc8ee4a5a7cb19fda87792c73108b2560cf746e27a4f5d6db371e4a8f5650"
+  },
+  "embeddings.npz": {
+    "bytes": 2248171,
+    "sha256": "64ea778c64959cfb9484cf845bd81f6fc1ade244d986742caaaf3a0894be4045"
+  },
+  "selected_model/model.pt": {
+    "bytes": 5529245,
+    "sha256": "b40659ef4b8c694826da8cd38d2a97968ff5c04fb3f47d246dc8a013336386b4"
+  },
+  "selected_model/adata.h5ad": {
+    "bytes": 46164352,
+    "sha256": "1e239a0a71ab16c39246703f3809a70b40ae3137157cbea5cd38541bc74cf4ad"
+  },
+  "checkpoints/epoch=98-step=3564-elbo_validation=579.5720825195312/model.pt": {
+    "bytes": 5419549,
+    "sha256": "1c6480dc452341f30a0cded332b9436165f5a9d80a4ed05975899310e0b6941f"
+  }
+}

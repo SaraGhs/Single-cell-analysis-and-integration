@@ -1,0 +1,10 @@
+{
+  "dataset": "Human lung atlas preprocessed integration tutorial object",
+  "url": "https://exampledata.scverse.org/scvi-tools/lung_atlas_preprocessed.h5ad",
+  "tutorial": "https://docs.scvi-tools.org/en/stable/tutorials/notebooks/scrna/harmonization.html",
+  "bytes": 658880480,
+  "sha256": "a5f3c171713f3b3f5791ea2ac59f55c5f79dd1cb7eb9d1ca748176a385d71e5c",
+  "reviewed_at_utc": "2026-11-30T22:57:14.414336+00:00",
+  "scope": "Upstream preprocessed, gene-selected object; distinct from PBMC3k",
+  "redistribution": "Dataset is not included in the checkpoint ZIP. Consult original study and upstream distribution terms before redistribution."
+}

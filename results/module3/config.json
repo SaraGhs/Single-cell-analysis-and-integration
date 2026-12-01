@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "cell_budget": 10000,
+  "dimensions": 30,
+  "max_epochs": 100,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "n_layers": 2,
+  "n_hidden": 128,
+  "gene_likelihood": "nb",
+  "early_stopping_patience": 15,
+  "kl_warmup_epochs": 20,
+  "knn": 30,
+  "silhouette_cells": 3000,
+  "minimum_label_batch_cells": 10,
+  "minimum_label_cells": 60,
+  "minimum_silhouette_label_cells": 20
+}

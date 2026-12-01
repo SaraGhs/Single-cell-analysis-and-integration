@@ -1,0 +1,19 @@
+{
+  "cells": 32472,
+  "genes": 2000,
+  "batches": 16,
+  "donors": 16,
+  "reference_labels": 17,
+  "finite_counts": true,
+  "negative_entries": 0,
+  "nonzero_entries": 9147472,
+  "noninteger_entries_tolerance_1e_6": 8013596,
+  "fraction_noninteger_among_nonzero": 0.8760448788474018,
+  "min_count": 0.0,
+  "max_count": 1873.0,
+  "selected_gene_count_sum_min": 45.0,
+  "selected_gene_count_sum_median": 512.2142028808594,
+  "selected_gene_count_sum_max": 6733.0,
+  "all_reference_types_in_multiple_batches": true,
+  "training_performed": false
+}

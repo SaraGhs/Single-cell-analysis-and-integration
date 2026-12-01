@@ -1,0 +1,3 @@
+method,macro_reference_silhouette,macro_neighbor_reference_agreement,macro_conditional_batch_composition_agreement,eligible_mixing_labels
+PCA,0.16123543385765515,0.8456498934893637,0.6486524315540001,14
+scVI,0.17747590941144153,0.7197972676985798,0.8320331571552985,14

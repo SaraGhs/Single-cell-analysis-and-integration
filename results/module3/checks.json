@@ -1,0 +1,13 @@
+{
+  "source_hash_verified": true,
+  "same_cells_genes_and_dimensions": true,
+  "training_cells": 9000,
+  "validation_cells": 1000,
+  "reference_labels_used_for_model_fit": false,
+  "best_checkpoint_reloaded": true,
+  "model_reload_latent_comparison": true,
+  "metrics_descriptive_transductive": true,
+  "donor_independent_evaluation": false,
+  "batch_donor_confounded": true,
+  "corrected_fractional_counts_preserved": true
+}

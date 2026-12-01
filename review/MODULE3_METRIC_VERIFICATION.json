@@ -1,0 +1,24 @@
+{
+  "independent_metric_max_abs_difference": 9.953510016202927e-09,
+  "metrics": [
+    {
+      "method": "PCA",
+      "macro_reference_silhouette": 0.16123543679714203,
+      "macro_neighbor_reference_agreement": 0.8456498934893637,
+      "macro_conditional_batch_composition_agreement": 0.6486524315540001,
+      "eligible_mixing_labels": 14
+    },
+    {
+      "method": "scVI",
+      "macro_reference_silhouette": 0.17747589945793152,
+      "macro_neighbor_reference_agreement": 0.7197972676985798,
+      "macro_conditional_batch_composition_agreement": 0.8320331571552985,
+      "eligible_mixing_labels": 14
+    }
+  ],
+  "validation_epochs": 100,
+  "best_epoch_zero_based": 98,
+  "best_epoch_one_based": 99,
+  "negative_elbo": 579.5720825195312,
+  "scope": "Metrics recomputed from saved arrays; model weights not deserialized and original H5AD expressions not independently loaded."
+}

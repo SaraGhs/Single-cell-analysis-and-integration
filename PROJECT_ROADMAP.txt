@@ -1,77 +1,24 @@
 SINGLE-CELL ANALYSIS AND INTEGRATION
-One repository, incremental milestones
+One repository, linked datasets and incremental analyses
 
-Suggested repository name: single-cell-analysis-and-integration
-Current status: baseline outputs reviewed and packaged for an initial GitHub snapshot.
-Provisional annotation and fixed-PCA clustering sensitivity have been executed and reviewed.
-Broader preprocessing sensitivity and multi-sample integration remain open.
+Current snapshot
+1. PBMC3k baseline: executed, reviewed and published.
+2. Provisional annotation and fixed-PCA clustering sensitivity: executed, reviewed and published.
+3. Separate multi-batch lung atlas PCA/scVI comparison: executed and reviewed; this update is ready for publication.
+4. Consolidated reporting: root README and contribution statement updated with actual observations and trade-offs. Publication verification follows upload.
 
-Project question
-How do documented preprocessing choices, marker review and multi-sample
-integration influence interpretable single-cell representations?
+Scope completed
+QC/normalization/count preservation, exploratory PCA/UMAP/Leiden/markers on PBMC3k; provisional broad labels; 13 clustering settings; audited lung data; one unsupervised scVI run and same-cell representation comparison with local/reference and mixing diagnostics.
 
-Milestone 1 — PBMC3k exploratory baseline — target release v0.1
-Implementation: baseline execution and exported-output review completed.
-Recovered H5AD hash/size verified; internal matrix inspection is not claimed.
-The archived executed notebook belongs to the earlier environment; see README.
-Run the current notebook through raw QC, reviewed filtering, count preservation,
-normalization, HVG/PCA, neighbor graph, UMAP, Leiden and marker exploration.
-First checkpoint: code cells 1-4 only; review raw QC before filtering.
-Deliverables: executed notebook, provenance, configuration, QC tables/plots,
-cluster sizes, marker tables, environment and limitations.
-Commit and publish this milestone only after reviewing the actual outputs.
-Keep cell-type assignments unconfirmed at this baseline stage.
+Open scope, not completed
+QC-threshold, normalization and HVG-selection robustness; independent cell annotations; formal doublet detection; repeated-seed scVI uncertainty; multi-method standard integration benchmarking; donor-independent generalization.
+These are limitations/future work and are not represented as completed modules.
 
-Milestone 2 — Annotation and robustness — target release v0.2
-Status: provisional annotation and 13-setting fixed-PCA clustering sensitivity executed and reviewed.
-QC-threshold, normalization and HVG-selection sensitivity remain unimplemented.
-Do not describe the entire planned robustness scope as completed.
-Use the retained PBMC3k counts, marker evidence and metadata from milestone 1.
-Assess plausible cell identities from multiple markers and an appropriate
-reference. Keep uncertain or mixed groups labelled unresolved.
-Assess sensitivity to a small prespecified set of QC, PCA and clustering choices.
-The starter already reports a limited resolution comparison; this extension
-will expand and interpret it, rather than claim a second independent result.
-Deliverables: annotation evidence table with confidence/uncertainty, reference
-citations, annotated figures and robustness report. No ground-truth accuracy
-claim unless independently labelled evaluation data genuinely support it.
-Publish in the same repository after review.
+Data distinction
+PBMC3k is one healthy-donor sample. The lung atlas is a separate upstream-preprocessed dataset with 16 donor/batch IDs. It is not a continuation of the same biological cohort. No artificial PBMC batches and no cross-tissue concatenation are used.
 
-Milestone 3 — Multi-sample integration with scVI — target release v0.3
-Status: planned; dataset selection and code preparation pending.
-Select accessible public raw-count data with genuine multiple samples/batches,
-clear donor/sample/technology metadata, usable provenance and a manageable size.
-Do not create artificial batch labels from PBMC3k merely to claim correction.
-This module will use a separate multi-sample dataset; it does not turn the
-single-donor baseline into a multi-donor experiment.
-Compare an unintegrated baseline against scVI integration, evaluating technical
-mixing together with preservation of supported biological structure.
-Split/tune/evaluate according to the chosen question and donor design; do not
-treat individual cells as independent donor replicates or chase prettier UMAPs.
-Record counts, choices, model settings, actual results, failure modes and cost.
-The earlier MNIST VAE is conceptual preparation; scVI uses a different model
-suited to single-cell count data, not MNIST weights applied to expression.
-Publish this module in the same repository after review, with explicit data scope.
+Publication
+Keep all modules in the same repository. Normal uploads contain lightweight results, notebooks and small representation arrays. Keep model weights and selected H5AD locally, with hashes recorded in the repository. Preserve actual version/configuration records. Never replace the reviewed root documents with regenerated starter templates.
 
-Milestone 4 — Consolidated final report — target release v1.0
-Status: planned; depends on completed and reviewed earlier milestones.
-One concise root README, linked methods/results for each module, a clear
-contribution statement, reproducibility instructions, data/assistance credits
-and a synthesis of what was actually learned and what remains uncertain.
-Consolidate the completed work into one resume project with one or two selected
-bullets tailored to the job. Do not list every notebook as a separate project.
-
-Publication structure
-Use one repository with a short root README and linked module notebooks.
-Keep baseline and multi-sample data clearly separated, with corresponding
-results folders, environment records and configurations.
-One project may contain several focused notebooks; no giant notebook is required.
-Keep raw datasets and large processed objects outside normal Git uploads.
-Record optional release tags only for milestones that are actually complete.
-All publication content remains English; the personal learning guide is Persian.
-
-Scope control
-RNA velocity, perturbation prediction, spatial analysis and donor-level disease
-comparisons are not part of this committed roadmap. Add a module only when it
-answers the shared question with suitable data and a feasible evaluation.
-Neither three finished modules nor any performance improvement is promised.
+Interpretation
+The scVI run shows a trade-off, not uniform superiority. Mixing diagnostics cannot distinguish removal of technical effects from donor biology in this design. No clinical, disease-effect or classification-accuracy claim is supported.
